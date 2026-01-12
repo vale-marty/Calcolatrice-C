@@ -1,4 +1,4 @@
-# 🧮 Calcolatrice Modulare in C
+# 🧮 Calcolatrice Scientifica di base in C
 
 Un progetto che implementa una calcolatrice scientifica di base. Il codice è strutturato in modo modulare per separare l'interfaccia (Header), la logica matematica (Implementazione) e l'interazione con l'utente (Main).
 
@@ -42,3 +42,4 @@ Se non hai `make` installato, puoi compilare manualmente unendo i file sorgente:
    ```powershell
    .\calcolatrice.exe
    ```
+
